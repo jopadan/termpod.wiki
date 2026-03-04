@@ -6,6 +6,9 @@
 * [[String Helpers]]
 * [[Version History]]
 * [[Related Software]]
+
+**POD - Payable on Death - Terminal Reality Game archive file format.**
+
 ```cpp
 enum class version
 {
